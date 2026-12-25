@@ -1,0 +1,27 @@
+:root { --brand: #A53445; --heading: #A53445; --text: #1B2140; --muted: #555B75; --line: #4A4A4A; --bg: #FCF5F6; --tint: #F4DDE0; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: Inter, sans-serif; }
+nav { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; padding: 16px 48px; background: #fff; border-bottom: 1px solid #ddd; }
+.logo { font-size: 22px; font-weight: 700; color: var(--brand); text-decoration: none; }
+main { max-width: 1180px; margin: 0 auto; padding: 40px 24px; display: flex; flex-direction: column; gap: 24px; }
+main.narrow { max-width: 600px; }
+h1 { margin: 0; color: var(--heading); font-size: 36px; }
+h2, h3 { margin: 0; }
+p { margin: 0; color: var(--muted); }
+.row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 20px; }
+.box { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 12px; overflow-x: auto; }
+.two { display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start; }
+.two > :first-child { flex: 2 1 420px; }
+.two > :last-child { flex: 1 1 260px; }
+.thumb { height: 130px; width: 100%; object-fit: cover; border-radius: 10px; background: var(--tint); }
+.btn { background: var(--brand); color: #fff; border: 1px solid var(--brand); border-radius: 8px; padding: 12px 24px; font: 700 18px Inter, sans-serif; min-height: 44px; cursor: pointer; text-decoration: none; text-align: center; }
+.btn.ghost { background: #fff; color: var(--text); border-color: var(--line); font-size: 14px; font-weight: 600; padding: 10px 16px; }
+.btn.ghost.on { background: var(--tint); }
+.btn:disabled { opacity: .6; }
+label { display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600; }
+input, select { height: 44px; border: 1px solid var(--line); border-radius: 8px; padding: 0 12px; font: 15px Inter, sans-serif; background: #fff; }
+.error { color: #9B1C1C; font-weight: 600; }
+table { width: 100%; border-collapse: collapse; text-align: left; font-size: 14px; }
+th, td { padding: 12px 8px; border-bottom: 1px solid #ddd; }
+@media (max-width: 600px) { nav { padding: 12px 16px; } h1 { font-size: 28px; } }
